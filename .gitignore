@@ -9,6 +9,14 @@ __pycache__/
 # Environment / IDE
 .vscode/
 .idea/
+.venv/
 *.venv
 env/
 venv/
+
+# Reports, lecture PDFs, and caches
+*.pdf
+Materi 1 - 10/
+.tokens_cache.json
+nltk_data/
+catboost_info/
